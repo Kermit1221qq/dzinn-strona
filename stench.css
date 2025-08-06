@@ -1,0 +1,280 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+
+header {
+
+  background-image: url(img/kosmos.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  width: 100%;
+  height: 100vh;
+  overflow-y: hidden
+
+
+}
+
+
+.logo {
+  position: fixed;
+  padding: 10px;
+  z-index: 1
+}
+
+hgroup {
+  position: fixed;
+  padding: 0 20px;
+  z-index: 1
+}
+
+h1 {
+  font-size: 2.0rem;
+  color: #4A838C;
+  padding-left: 2.5rem;
+  text-shadow: 0px 1px 1px #A1A395;
+
+}
+
+h3 {
+  color: white;
+  padding-left: 5rem;
+  font-size: 1rem
+}
+
+nav {
+  width: 100%;
+  background: #00316b;
+  position: fixed
+}
+
+ul {
+  width: 90%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: right;
+
+}
+
+ul > li {
+  display: inline-block;
+  padding: 20px;
+  list-style: none;
+
+}
+
+ul > li:hover {
+  background: #e91e63;
+}
+
+ul > li > a {
+  color: white;
+  text-decoration: none;
+}
+
+.toggle {
+  width: 100%;
+  font-size: 30px;
+  color: white;
+  padding: 10px 20px;
+  text-align: right;
+  background: #001f44;
+  display: none;
+
+}
+
+.stench {
+  background: url(img/zapachy.jpg);
+  background-size: cover;
+  width: 20%;
+  height: 700px;
+  background-position: center;
+  position: fixed;
+  top: 15%;
+  float: left;
+  margin-left: 3%;
+  bottom: 5%;
+  border-left: 4px solid #1C4F6E;
+  border-top: 6px solid #1C4F6E;
+}
+
+.stench:hover {
+
+  -webkit-transition-duration: 1s;
+  transition-duration: 1s;
+  -webkit-filter: grayscale(100%);
+  filter: grayscale(100%);
+
+}
+
+.article {
+
+  float: right;
+  width: 75%;
+  height: 90%;
+  margin-left: 5px;
+  margin-top: 85px
+}
+
+.article > h3 {
+  font-size: 20px;
+  line-height: 30px;
+  padding-left: 10px;
+  text-shadow: none;
+  border-bottom: 1px solid #00316b;
+  border-left: 1px solid #00316b;
+  color: #4A838C
+}
+
+.article > p {
+  padding-top: 20px;
+  color: white;
+  line-height: 35px;
+  width: 90%;
+  margin: 0 auto;
+  text-align: justify;
+  font-size: 17px;
+  font-family: 'Cairo', sans-serif;
+
+
+}
+
+#footer {
+  position: absolute;
+  left: 350px;
+  bottom: 30px;
+
+}
+
+#footer > a {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #295574;
+  font-family: 'Cairo', sans-serif;
+  line-height: 50px;
+  padding: 0 20px 0 40px;
+  text-align: center;
+  border-left: 1px solid white
+}
+
+#footer > a:hover {
+  color: white
+}
+
+@media (max-width: 1000px) {
+  .toggle {
+    display: block;
+
+  }
+
+  ul {
+    width: 100%;
+    display: none;
+    /*ten display jest na js aby znikało ul po kliknięciu*/
+
+
+  }
+
+  ul > li {
+    display: block;
+    text-align: center;
+
+  }
+
+  .active {
+    display: block;
+  }
+
+  header {
+    height: 100vh;
+    background-size: contain;
+    background-color: black;
+  }
+
+  .stench {
+    position: static;
+    height: 100%;
+
+  }
+
+  .article {
+    margin-top: 60px
+  }
+
+
+  .article > h3 {
+    font-size: 15px;
+  }
+
+  .article > p {
+    padding-top: 0;
+    line-height: 20px;
+    font-size: 15px;
+  }
+
+
+  #footer {
+    width: 100%;
+    background: #001F44;
+    position: fixed;
+    bottom: 0;
+    line-height: 50px;
+    left: 0;
+    display: block
+  }
+
+  #footer > a {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 0 30px;
+    margin-left: 2%;
+  }
+  .stench:hover{
+    display: none
+  }
+}
+@media (max-width: 384px){
+  header {
+    height: 120vh;
+  }
+
+  .article > h3 {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .article > p {
+
+    line-height: 15px;
+    font-size: 15px;
+  }
+}
+@media all and (max-width: 850px) and (orientation:landscape){
+  header {
+    height: 130vh;
+  }
+  
+}
+@media (min-width:360px) and (max-height: 741px) and (orientation:portrait){
+  header {
+    height: 100vh;
+  }
+}
+@media (max-height: 321px) and (orientation: landscape){
+  header{
+    height: 165vh
+  }
+}
+@media (max-height: 400px)and (orientation:landscape){
+  ul > li{
+  
+  padding: 15px;
+  
+
+}
+}
